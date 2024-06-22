@@ -4,4 +4,4 @@ Welcome to the VS22_SenoMasaki_2024T2 wiki!
 <summary>**コーディング規約**</summary>
 <div>
 
-#命名規則
+#　命名規則
