@@ -1,8 +1,5 @@
 Welcome to the VS22_SenoMasaki_2024T2 wiki!
 
-<details>
-<summary>コーディング規約</summary>
-<div>
 
 # 命名規則
 
@@ -18,5 +15,3 @@ Welcome to the VS22_SenoMasaki_2024T2 wiki!
 + 引数は　上記に沿って記述していく
 
 
-</div>
-</details>
