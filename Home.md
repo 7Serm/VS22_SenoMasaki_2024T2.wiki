@@ -6,4 +6,4 @@ Welcome to the VS22_SenoMasaki_2024T2 wiki!
 
 # 命名規則
 
-+ローカル変数
++ ローカル変数
